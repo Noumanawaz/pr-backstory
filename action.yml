@@ -1,0 +1,22 @@
+name: PR Backstory
+description: Comments on each pull request with why the code it changes was written, taken from the earlier pull requests, reviews and issues behind it.
+author: KnowWhyy
+branding:
+  icon: git-pull-request
+  color: orange
+inputs:
+  token:
+    description: Token used to read history and write the comment.
+    default: ${{ github.token }}
+  max-prs:
+    description: How many earlier pull requests to quote (1 to 10).
+    default: "4"
+  comment:
+    description: Set to "false" to write to the job summary only.
+    default: "true"
+  footer:
+    description: Set to "false" to hide the line saying where the comment came from.
+    default: "true"
+runs:
+  using: node24
+  main: src/index.mjs

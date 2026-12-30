@@ -1,0 +1,15 @@
+{
+  "name": "pr-backstory",
+  "version": "1.0.0",
+  "description": "Why the code in a pull request is the way it is, from the earlier pull requests, reviews and issues behind it.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "pr-backstory": "src/cli.mjs" },
+  "exports": "./src/backstory.mjs",
+  "files": ["src"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["github-action", "pull-request", "code-review", "git-blame", "code-history", "decision-log"],
+  "homepage": "https://knowwhyy.com/pr-backstory",
+  "repository": { "type": "git", "url": "git+https://github.com/Noumanawaz/pr-backstory.git" }
+}
