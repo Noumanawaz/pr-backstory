@@ -28,6 +28,9 @@ permissions:
   contents: read
   issues: read
   pull-requests: write
+concurrency:
+  group: pr-backstory-${{ github.event.number }}
+  cancel-in-progress: true
 jobs:
   backstory:
     runs-on: ubuntu-latest
