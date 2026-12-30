@@ -30,7 +30,7 @@ permissions:
   pull-requests: write
 concurrency:
   group: pr-backstory-${{ github.event.number }}
-  cancel-in-progress: true
+  cancel-in-progress: true # a newer push replaces an unfinished run
 jobs:
   backstory:
     runs-on: ubuntu-latest
